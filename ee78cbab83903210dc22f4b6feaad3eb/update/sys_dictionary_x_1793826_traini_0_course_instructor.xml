@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="instructor" table="x_1793826_traini_0_course">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true,encode_utf8=false</attributes>
         <audit>false</audit>
         <calculation/>
         <choice/>
@@ -47,7 +47,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-06 19:26:10</sys_created_on>
-        <sys_id>ae5748b783d43210dc22f4b6feaad3bb</sys_id>
         <sys_name>Instructors</sys_name>
         <sys_package display_value="Training Management" source="x_1793826_traini_0">ee78cbab83903210dc22f4b6feaad3eb</sys_package>
         <sys_policy/>

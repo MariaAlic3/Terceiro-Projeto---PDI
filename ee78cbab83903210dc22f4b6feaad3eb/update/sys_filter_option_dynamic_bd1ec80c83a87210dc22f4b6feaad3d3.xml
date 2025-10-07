@@ -11,6 +11,7 @@
         <script>new CourseInstructorFilter().getInstructors(current.course);</script>
         <script_reference_id/>
         <script_reference_table/>
+        <secondary_script/>
         <sys_class_name>sys_filter_option_dynamic</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2025-10-07 14:35:13</sys_created_on>
