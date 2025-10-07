@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="407cc7ef83903210dc22f4b6feaad312" extends="task" label="Schedule" max_length="40" name="x_1793826_traini_0_schedule" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Available Slots" max_length="40" name="available_slots" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Booked Slots" max_length="40" name="booked_slots" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" label="Capacity" max_length="40" name="capacity" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Course" mandatory="true" max_length="32" name="course" reference="x_1793826_traini_0_course" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" dynamic_ref_qual="bd1ec80c83a87210dc22f4b6feaad3d3" label="Instructor" max_length="40" name="instructor" reference="sys_user" reference_qual="javascript:new CourseInstructorFilter().getInstructors(current.course);" type="reference" use_reference_qualifier="dynamic"/>
+    </element>
+</database>

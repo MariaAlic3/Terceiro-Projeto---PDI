@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d12d472383d03210dc22f4b6feaad3bc" extends="task" label="Enrollment" max_length="40" name="x_1793826_traini_0_enrollment" type="collection">
+        <element label="Reproval Reason" max_length="40" name="reproval_reason" type="string"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Instructor" max_length="32" name="instructor" reference="x_1793826_traini_0_schedule" type="reference"/>
+        <element attributes="edge_encryption_enabled=true,encode_utf8=false" label="Course" max_length="32" name="course" reference="x_1793826_traini_0_course" type="reference"/>
+    </element>
+</database>
